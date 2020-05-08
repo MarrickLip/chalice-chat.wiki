@@ -1,1 +1,3 @@
-Welcome to the chalice-chat wiki!
+``` python
+from test import *
+```
