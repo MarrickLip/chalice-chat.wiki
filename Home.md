@@ -3,7 +3,10 @@
 
 @chat.Intent()
 class BookCar:
-  PickUpCity: chat.slots.AMAZON_US_CITY = Slot('In what city do you need to rent a car?')
+  PickUpCity: Slot(
+    chat.slots.AMAZON_US_CITY,
+    'In what city do you need to rent a car?', 
+)
 
 
 
